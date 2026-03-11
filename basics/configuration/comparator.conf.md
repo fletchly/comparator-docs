@@ -33,6 +33,13 @@ ai-provider {
     model="qwen3.5:397b-cloud"
   }
 }
+# Options for the web panel
+web-panel {
+  # Port to run the web panel on
+  port=8080
+  # Host to run the web panel on
+  host="0.0.0.0"
+}
 # Options for assistant tools
 tool {
   # Options for the web search tool
@@ -67,7 +74,6 @@ tool {
   }
 }
 # Config version - do not modify this value, as it may cause your config to be overwritten
-config-version=4
-
+config-version=5
 ```
 {% endcode %}
